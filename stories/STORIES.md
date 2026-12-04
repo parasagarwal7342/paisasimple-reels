@@ -56,3 +56,8 @@ Each goes out 5 minutes after that day's carousel (1:00 PM), teases the carousel
 | SP14 | 2026-12-01 | SP14-business-credit-cards.png | P14-business-credit-cards | https://paisasimple.com/en/insights/credit-cards/maximize-financial-flexibility-with-business-credit-cards |
 | SP15 | 2026-12-02 | SP15-movie-entertainment-cards.png | P15-movie-entertainment-cards | https://paisasimple.com/en/insights/credit-cards/maximize-fun-with-entertainment-credit-cards-india |
 | SP16 | 2026-12-03 | SP16-credit-card-cash-withdrawal.png | P16-credit-card-cash-withdrawal | https://paisasimple.com/en/insights/credit-cards/mastering-credit-card-interest-rates-india-guide |
+| SP17 | 2026-12-04 | SP17-rewards-cashback-points-miles.png | P17-rewards-cashback-points-miles | https://paisasimple.com/en/insights/credit-cards/maximizing-benefits-with-rewards-credit-cards-guide |
+| SP18 | 2026-12-05 | SP18-start-a-sip.png | P18-start-a-sip | https://paisasimple.com/en/insights/investments/how-to-invest-in-si-ps-in-india |
+| S18 | 2026-12-04 | S18-online-shopping-cards.png (reel 18 blocked) | - | https://paisasimple.com/en/insights/credit-cards/top-credit-cards-for-online-shopping-india |
+| S19 | 2026-12-05 | S19-rupay-upi-rewards.png (reel 19 blocked) | - | https://paisasimple.com/en/insights/credit-cards/explore-top-rupay-credit-cards-rewards-cashback |
+| SP21 | - | SP21-best-rewards-cards-2026.png | P21-best-rewards-cards-2026 | https://paisasimple.com/en/insights/credit-cards/top-rewards-credit-cards-india-maximize-benefits |
